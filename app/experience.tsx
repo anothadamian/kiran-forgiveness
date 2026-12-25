@@ -11,7 +11,7 @@ import {
   VIDEO_CONFIG,
 } from "./experience-utils";
 
-type Screen = "opening" | "envelope" | "time" | "question" | "gifts" | "letter" | "photopack" | "video";
+type Screen = "opening" | "envelope" | "time" | "question" | "gifts" | "letter" | "photopack" | "video" | "promise";
 type Curtain = "cover" | "reveal" | null;
 
 const flowerPositions = Array.from({ length: 36 }, (_, index) => {
@@ -385,6 +385,23 @@ export default function Experience({ letter }: { letter: string }) {
             </button>
           </div>
 
+          <div className="gifts-footer">
+            {button("Continue", "promise", "promise-cta")}
+            {back()}
+          </div>
+        </section>
+      )}
+
+      {/* HALAMAN 9: Promise (Last page) */}
+      {screen === "promise" && (
+        <section className="scene center promise-scene" key="promise">
+          <h1 className="script write">I Promise that this won&apos;t happen again!</h1>
+          <div className="promise-row">
+            <div className="sticker-frame sticker-bounce">
+              <img src="/gif/love%203.webp" alt="Cute bear sending love" className="sticker-img" />
+            </div>
+            <p className="promise-love">I Love You, Kiran!</p>
+          </div>
           {back()}
         </section>
       )}

@@ -346,6 +346,39 @@ button:disabled { cursor: default; }
 .gift-sparkle.s1 { top: -8px; right: -10px; }
 .gift-sparkle.s2 { bottom: 6px; left: -12px; animation-delay: 1s; }
 
+.gifts-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+}
+.promise-cta {
+  min-width: 150px;
+  font-weight: 600;
+}
+
+/* Halaman 9: Promise */
+.promise-scene h1 {
+  font-size: clamp(3.4rem, 5.8vw, 6.4rem);
+  max-width: 980px;
+  margin: 0 0 32px;
+}
+.promise-row {
+  width: min(720px, 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(24px, 7vw, 88px);
+  margin-bottom: 24px;
+}
+.promise-love {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.8vw, 2.3rem);
+  color: var(--blue-light);
+  text-align: left;
+}
+
 /* Halaman 6: Letter + Music */
 .letter-scene { padding: 70px 22px 85px; }
 .read-progress { position: fixed; z-index: 10; top: 0; left: 0; width: 100%; height: 3px; background: #769fc038; }
@@ -748,6 +781,9 @@ button:disabled { cursor: default; }
   .space-row { flex-direction: column-reverse; gap: 20px; }
   .space-copy { text-align: center; }
   .gift-grid { grid-template-columns: 1fr; max-width: 280px; }
+  .promise-scene h1 { font-size: clamp(2.9rem, 11vw, 4.4rem); margin-bottom: 24px; }
+  .promise-row { flex-direction: column; gap: 20px; }
+  .promise-love { text-align: center; }
   .letter-scene { padding: 46px 18px 72px; }
   .letter-inner h1 { font-size: 4.5rem; }
   .letter-sticker { width: 64px; height: 64px; top: -28px; right: -6px; }
